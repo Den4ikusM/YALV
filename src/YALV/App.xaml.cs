@@ -16,7 +16,7 @@ namespace YALV
 
             var serviceProvider = ServiceProvider.Build(container =>
             {
-                container.RegisterSingleton<ICommandLineArgs>(() => new CommandLineArgs(e.Args));
+                container.RegisterSingleton<ICommandLineArgs>(() => new CommandLineArgs(e.Args, "LogItems.bin", "LogItems2.bin"));
                 container.RegisterSingleton<IUiCultureProvider>(() => new AppConfigCultureProvider());
                 container.RegisterSingleton<MainWindow>();
             });

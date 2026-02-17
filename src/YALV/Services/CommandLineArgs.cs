@@ -1,12 +1,15 @@
-﻿namespace YALV
+﻿using System.Collections.Generic;
+using System.Linq;
+
+namespace YALV
 {
     class CommandLineArgs : ICommandLineArgs
     {
         public string[] Args { get; }
 
-        public CommandLineArgs(string[] args)
+        public CommandLineArgs(IEnumerable<string> args, params string[] argsList)
         {
-            Args = args;
+            Args = args.Concat(argsList).ToArray();
         }
     }
 }

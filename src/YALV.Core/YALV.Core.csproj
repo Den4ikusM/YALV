@@ -64,6 +64,7 @@
     <Compile Include="Providers\FileEntriesProvider.cs" />
     <Compile Include="Providers\MsSqlServerEntriesProvider.cs" />
     <Compile Include="Providers\SqliteEntriesProvider.cs" />
+    <Compile Include="Providers\TestEntriesProvider.cs" />
     <Compile Include="Providers\UdpEntriesProvider.cs" />
     <Compile Include="Providers\XmlEntriesProvider.cs" />
   </ItemGroup>
